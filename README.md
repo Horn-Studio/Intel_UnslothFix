@@ -1,5 +1,5 @@
 <div align="center">
-
+**Unslorh官方现已修复了全部问题，现在你可以直接安装Unsloth Destop来使用Unsloth**
 # Intel XPU设备运行Unsloth修复
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
